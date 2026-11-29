@@ -6,7 +6,7 @@ Backend engineer with 7+ years of experience, based in Da Nang, Vietnam (UTC+7) 
 
 **[DAHA Fit](https://daha.fit)**: a training app for iOS and Android, currently in testing. Flutter, NestJS, PostgreSQL, Docker. It has 500+ exercises, an AI plan builder that drafts routines from your goal, available days and equipment, and a coach that answers questions about your recorded workouts.
 
-**AI engineering agent**: a Telegram-controlled agent that runs on Linux with Goose CLI and OpenRouter, with budget caps and limited concurrency.
+**[AI engineering agent](https://github.com/NurlanMehdi/telegram-ai-engineering-agent)**: a Telegram-controlled agent that runs on Linux with Goose CLI and OpenRouter, with budget caps and limited concurrency.
 
 ### Recent work
 
